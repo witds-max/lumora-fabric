@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "lumora",
+	"version": "${version}",
+	"name": "Lumora",
+	"description": "Menu GUI pemain, rank, key, /bukulist, /von, ClearLag, pesan join/leave, format chat, serta spawn/home/warp/back/tpa. Mod Fabric server-side.",
+	"authors": [
+		"Lumora Fabric"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"id.lumora.LumoraMod"
+		]
+	},
+	"mixins": [
+		"lumora.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*",
+		"fabric-permissions-api-v0": "*"
+	},
+	"suggests": {
+		"luckperms": "*"
+	}
+}
